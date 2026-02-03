@@ -1,0 +1,33 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+.base{
+    width:350px;
+    height:250px;
+    background:grey;
+    font-size:18px;
+    text-align:center;
+    margin:100px 0 0 100px;
+   /* perspective:800px;*/
+   perspective:800px;
+   /*perspective-origin:center center;*/
+   /*perspective-origin:left;*/
+   /* perspective-origin:right;*/
+   /* perspective-origin:top;*/
+    /*perspective-origin:bottom;*/
+   /* perspective-origin:left bottom;*/
+  /* perspective-origin:bottom right;*/
+   /* perspective-origin:top right;*/
+    perspective-origin:20% 50%;
+
+}
+#box{
+    width:350px;
+    height:250px;
+    background:tomato;
+   /* transform:none;*/
+   /*transform:rotateX(60deg);*/
+   /*transform:rotateX(80deg);*/
+  /* transform:rotateX(30deg);*/
+  transform:rotateY(60deg);
+}
